@@ -22,23 +22,23 @@
       1: {
         id: 1,
         title: "Stomp the Yard",
-        tag_ids: [2, 8],
+        tag_ids: [2, 5],
       },
       2: {
         id: 2,
         title: "GRV 2nd Place | FRONTROW | World of Dance #WODLA '14",
-        genre_ids: [3, 8],
+        tag_ids: [3, 5],
       },
       3: {
         id: 3,
         title: "Intermediate Advanced Ballet Barre | Kathryn Morgan",
-        genre_ids: [1, 7],
+        tag_ids: [1, 4],
       },
     tags: {
       1: {
         id: 1,
         tag: "Movie",
-        video_ids: [2],
+        video_ids: [2,5],
       },
       2: {
         id: 2,
@@ -48,48 +48,18 @@
       3: {
         id: 3,
         tag: "Performance",
-        video_ids: [],
+        video_ids: [3,4],
       },
       4: {
         id: 4,
-        tag: "Concept Video",
-        video_ids: [3],
+        tag: "Ballet",
+        video_ids: [7,9],
       },
       5: {
         id: 5,
-        tag: "Class Footage",
-        video_ids: [1,3],
-      },
-      6: {
-        id: 6,
-        tag: "Miscellaneous",
-        video_ids: [1,3],
-      },
-      7: {
-        id: 7,
-        tag: "Ballet",
-        video_ids: [1,3],
-      },
-      8: {
-        id: 8,
         tag: "Hip-Hop",
-        video_ids: [1,3],
+        video_ids: [1,2,4],
       },
-      9: {
-        id: 9,
-        tag: "Jazz",
-        video_ids: [1,3],
-      }, 
-      10: {
-        id: 10,
-        tag: "Lyrical",
-        video_ids: [1,3],
-      }, 
-      11: {
-        id: 11,
-        tag: "Contemporary",
-        video_ids: [1,3],
-      }, 
     }
   },
   ui: {

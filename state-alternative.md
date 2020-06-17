@@ -1,4 +1,4 @@
-{
+```{
   current_user: {
     id: 1,
     name: 'Elisha',
@@ -60,4 +60,4 @@
     login: ["Invalid username/password credentials"],
     password: ["Password must be at least 7 characters long"],
   },
-}
+}```

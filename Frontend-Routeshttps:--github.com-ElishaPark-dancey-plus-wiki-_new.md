@@ -1,9 +1,9 @@
 ## Component Structure:
 * Root
-* * App
-* * * NavBar
-* * * Main Components
-* * * Footer
+   * App
+      * NavBar
+      * Main Components
+      * Footer
 
 
 ## App Components:

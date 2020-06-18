@@ -7,7 +7,7 @@
 
 
 ## App Components:
-* `/Splash`
+* `/` Splash
 * `/login` NewSessionForm
 * `/home` HomeComponent
 * `/search` SearchComponent

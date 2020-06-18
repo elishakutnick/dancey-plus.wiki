@@ -7,9 +7,9 @@
 
 
 ## App Components:
-* /Splash
-* /login NewSessionForm
-* /home HomeComponent
-* /search SearchComponent
-* /watchlist WatchListComponent
-* /videos/:video_id VideoPlayerComponent
+* `/Splash`
+* `/login` NewSessionForm
+* `/home` HomeComponent
+* `/search` SearchComponent
+* `/watchlist` WatchListComponent
+* `/videos/:video_id` VideoPlayerComponent

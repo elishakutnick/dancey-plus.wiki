@@ -5,5 +5,5 @@ Welcome to the dancey-plus wiki!
 * [MVP List](https://github.com/ElishaPark/dancey-plus/wiki/MVP-List)
 * [Schema](https://github.com/ElishaPark/dancey-plus/wiki/Schema)
 * [Sample State](https://github.com/ElishaPark/dancey-plus/wiki/Sample-State)
-* [Frontend Routes and Components](https://github.com/ElishaPark/dancey-plus/wiki/Frontend-Routes)
+* [Frontend Routes and Components](https://github.com/ElishaPark/dancey-plus/wiki/Frontend-Routes-and-Components)
 * [Backend Routes](https://github.com/ElishaPark/dancey-plus/wiki/Backend-Routes)

@@ -12,4 +12,4 @@
 * `/home` HomeComponent
 * `/search` SearchComponent
 * `/watchlist` WatchListComponent
-* `/videos/:video_id` VideoPlayerComponent
+* `/videos/videoId` VideoPlayerComponent

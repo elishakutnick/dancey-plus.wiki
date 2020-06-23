@@ -16,66 +16,71 @@
         id: 3,
         name: "Queen Bey",
         email: "beyonceisqueen@hotmail.com",
-      }
+      },
     },
     videos: {
       1: {
         id: 1,
-        title: "Stomp the Yard",
-        tag_ids: [2, 5],
+        title: "Stomp the Yard"
       },
       2: {
         id: 2,
-        title: "GRV 2nd Place | FRONTROW | World of Dance #WODLA '14",
-        tag_ids: [3, 5],
+        title: "GRV 2nd Place | FRONTROW | World of Dance #WODLA '14"
       },
       3: {
         id: 3,
-        title: "Intermediate Advanced Ballet Barre | Kathryn Morgan",
-        tag_ids: [1, 4],
+        title: "Intermediate Advanced Ballet Barre | Kathryn Morgan"
       },
+    },
     tags: {
       1: {
         id: 1,
-        tag: "Movie",
-        video_ids: [2,5],
+        name: "Movie"
       },
       2: {
         id: 2,
-        tag: "Tutorial",
-        video_ids: [1],
+        name: "Tutorial"
       },
       3: {
         id: 3,
-        tag: "Performance",
-        video_ids: [3,4],
+        name: "Performance"
       },
       4: {
         id: 4,
-        tag: "Ballet",
-        video_ids: [7,9],
+        name: "Ballet"
       },
       5: {
         id: 5,
-        tag: "Hip-Hop",
-        video_ids: [1,2,4],
+        tag: "Hip-Hop"
       },
-    }
+    },
+    video_tags: {
+      1: {
+        id: 1,
+        tagId: 4,
+        videoId:6
+      },
+      2: {
+        id: 2,
+        tagId: 10,
+        videoId: 2
+      },
+    },
+    user_saved_video: {
+      1: {
+        id: 1,
+        userId: 10,
+        videoId: 2,
+        createdAt: 10/10/2019
+      },
+      2: {
+        id: 2,
+        userId: 4,
+        videoId: 3,
+        createdAt: 01/02/2020
+      },
+    },
   },
-  video_tags: {
-   1: {
-   },
-   2: {
-   },
-  },
-
-  user_saved_video: {
-   1: {
-   },
-   2: {
-   },
-  },
-  
   ui: {
     loading: true/false
   },

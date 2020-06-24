@@ -9,6 +9,8 @@
 ### `Users`
 * `GET /api/users/:id` - returns the user's information
 * `POST /api/users` - sign up
+* `PATCH /api/users/:id` - update the user's information
+* `DELETE /api/users/:id` - delete the user's profile
 
 ### `Videos`
 * `GET /api/videos` - displays all videos

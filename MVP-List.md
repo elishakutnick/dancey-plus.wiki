@@ -7,6 +7,7 @@ DanceyPlus is a full-stack web application clone of DisneyPlus, specifically fea
 ## 3. Display Videos (3 days)
 * Large video player will display at top of homepage when logged in.
 * Logged in users will see index of other videos displayed below.
+* Logged in users will be able to update profile name information
 ## 4. Tags (1 day)
 * Videos will be organized by tag, with a different tag displayed per row.
 ## 5. Watchlist (3 days)

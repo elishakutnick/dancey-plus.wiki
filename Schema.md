@@ -46,7 +46,7 @@
 * index on tag_id, unique: true
 * index on video_id, unique: true
 
-## `user_saved_video`
+## `user_saved_videos`
 | column name  | data type | details                   |
 |--------------|-----------|---------------------------|
 | `id`         | integer   | not null, primary key     |

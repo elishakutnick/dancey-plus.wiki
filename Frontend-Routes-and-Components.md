@@ -9,7 +9,7 @@
 ## App Components:
 * `/` Splash
 * `/login` NewSessionForm
-* `/home` HomeComponent
+* `/home` HomeComponent, TagCarousel 
 * `/search` SearchComponent
 * `/watchlist` WatchListComponent
 * `/videos/:videoId` VideoPlayerComponent

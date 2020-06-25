@@ -1,6 +1,6 @@
 Welcome to the dancey-plus wiki!
 
-[Heroku Link to be inserted]
+[Link to Heroku](https://dancey-plus.herokuapp.com/#/)
 
 * [MVP List](https://github.com/ElishaPark/dancey-plus/wiki/MVP-List)
 * [Schema](https://github.com/ElishaPark/dancey-plus/wiki/Schema)
